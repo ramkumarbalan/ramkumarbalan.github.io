@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Vizha: Family Function Planner</title>
+<meta name="description" content="Help test Vizha, a simple offline planner for Indian family functions. Android only, takes 2 minutes to join.">
+<meta property="og:title" content="Help test Vizha 🪔">
+<meta property="og:description" content="A simple, offline planner for weddings and family functions. Join the Android test in 2 minutes.">
+<meta property="og:image" content="https://ramkumarbalan.github.io/vizha-test/feature-graphic.png">
+<style>
+  :root { --bg:#FBF7F0; --card:#fff; --text:#2A2230; --muted:#6B6070; --purple:#5B2A86; --gold:#C9A24B; --line:#EEE6DA; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1C1622; --card:#261E2E; --text:#EDE6F2; --muted:#A99BB3; --purple:#C9A9E6; --line:#3A3044; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,"Segoe UI",Roboto,Inter,sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:32px 20px 64px; }
+  .hero { text-align:center; }
+  .logo { width:96px; height:96px; margin:0 auto 16px; display:block; }
+  h1, h2 { font-family:Georgia,"Playfair Display",serif; color:var(--purple); line-height:1.2; }
+  h1 { font-size:32px; margin:0 0 8px; }
+  h2 { font-size:22px; margin:40px 0 12px; }
+  .lead { color:var(--muted); font-size:17px; margin:0 auto; max-width:480px; }
+  .pill { display:inline-block; margin-top:16px; padding:6px 14px; border-radius:999px; background:var(--card); box-shadow:0 1px 4px rgba(0,0,0,.08); font-size:14px; }
+  .features { display:grid; gap:10px; padding:0; list-style:none; margin:0; }
+  .features li { background:var(--card); border-radius:14px; padding:12px 16px; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+  .step { display:flex; gap:16px; background:var(--card); border-radius:16px; padding:18px; box-shadow:0 1px 6px rgba(0,0,0,.07); margin-bottom:14px; }
+  .num { flex:none; width:36px; height:36px; border-radius:50%; background:var(--purple); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; }
+  @media (prefers-color-scheme: dark) { .num { color:#1C1622; } }
+  .step h3 { margin:0 0 4px; font-size:17px; }
+  .step p { margin:0 0 12px; color:var(--muted); font-size:15px; }
+  .btn { display:inline-block; padding:12px 20px; min-height:44px; border-radius:12px; background:#5B2A86; color:#fff; text-decoration:none; font-weight:600; }
+  .btn.gold { background:var(--gold); color:#2A2230; }
+  .note { border-left:4px solid var(--gold); background:var(--card); border-radius:8px; padding:14px 16px; font-size:15px; }
+  .faq dt { font-weight:600; margin-top:14px; }
+  .faq dd { margin:4px 0 0; color:var(--muted); }
+  footer { margin-top:48px; text-align:center; color:var(--muted); font-size:14px; }
+  a { color:var(--purple); }
+</style>
+</head>
+<body>
+<main>
+
+<section class="hero">
+  <svg class="logo" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vizha logo">
+    <rect width="140" height="140" rx="32" fill="#5B2A86"/>
+    <path d="M30 118 V58 Q30 22 70 18 Q110 22 110 58 V118" fill="none" stroke="#C9A24B" stroke-width="2.5"/>
+    <path d="M30 44 Q70 60 110 44" fill="none" stroke="#C9A24B" stroke-width="2"/>
+    <g fill="#C9A24B"><path d="M44 50 q-4 12 0 19 q4 -7 0 -19Z"/><path d="M57 54 q-4 12 0 19 q4 -7 0 -19Z"/><path d="M70 55 q-4 12 0 19 q4 -7 0 -19Z"/><path d="M83 54 q-4 12 0 19 q4 -7 0 -19Z"/><path d="M96 50 q-4 12 0 19 q4 -7 0 -19Z"/></g>
+    <text x="70" y="98" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#FBF7F0">Vizha</text>
+    <g fill="#C9A24B"><circle cx="55" cy="112" r="2"/><circle cx="65" cy="112" r="2"/><circle cx="75" cy="112" r="2"/><circle cx="85" cy="112" r="2"/><circle cx="60" cy="118" r="2"/><circle cx="70" cy="118" r="2"/><circle cx="80" cy="118" r="2"/></g>
+  </svg>
+  <h1>Help test Vizha 🪔</h1>
+  <p class="lead">A simple, calm planner for Indian family functions: weddings, Seemantham, housewarmings, kaadhu kuthu, birthdays and more.</p>
+  <span class="pill">📱 Android only · ⏱️ 2 minutes to join · Free</span>
+</section>
+
+<h2>What you'll be testing</h2>
+<ul class="features">
+  <li>👨‍👩‍👧 <strong>Guests &amp; families</strong>: add a whole family in one go, or paste a list from WhatsApp</li>
+  <li>₹ <strong>Budget &amp; expenses</strong>: planned, spent and left, in Indian format</li>
+  <li>🏪 <strong>Vendors</strong>: what you agreed, what you've paid, what's still due</li>
+  <li>🍛 <strong>Menu, checklist &amp; shopping</strong>, all in one place</li>
+  <li>💍 <strong>Bride's side &amp; groom's side</strong> plan separately</li>
+  <li>🔒 <strong>No login, works offline.</strong> Your plans stay on your phone</li>
+</ul>
+
+<h2>Join in 3 steps</h2>
+
+<div class="step">
+  <div class="num">1</div>
+  <div>
+    <h3>Join the testers group</h3>
+    <p>Use the same Gmail that's signed in to the Play Store on your phone.</p>
+    <a class="btn" href="https://groups.google.com/g/vizha-testers" target="_blank" rel="noopener">Join the group</a>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">2</div>
+  <div>
+    <h3>Become a tester and install</h3>
+    <p>Tap "Become a tester", then "Download it on Google Play". If it says the app isn't found, wait a few minutes after step 1 and try again.</p>
+    <a class="btn" href="https://play.google.com/apps/testing/com.vizha.planner" target="_blank" rel="noopener">Become a tester</a>
+  </div>
+</div>
+
+<div class="step">
+  <div class="num">3</div>
+  <div>
+    <h3>Use it, then tell me what you think</h3>
+    <p>Keep Vizha installed for 14 days and open it a few times. Try the sample wedding first. Then share honest feedback, good or bad.</p>
+    <a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLSd1GsVR6ABRE5L3XII6FkjR88WuRnL_GGUBpuIHvMlTu22qiA/viewform" target="_blank" rel="noopener">Give feedback</a>
+  </div>
+</div>
+
+<div class="note">
+  <strong>Why 14 days?</strong> Google Play needs at least 12 testers to keep the app for 14 days before it can be released to everyone. Your help really makes the launch possible. 🙏
+</div>
+
+<h2>Questions</h2>
+<dl class="faq">
+  <dt>Is it safe? What data do you see?</dt>
+  <dd>Everything you plan stays only on your phone. There's no account and no server for your plans. Only anonymous usage counts and crash reports are sent. <a href="https://ramkumarbalan.github.io/vizha-privacy/">Privacy policy</a></dd>
+  <dt>I have an iPhone. Can I join?</dt>
+  <dd>Not yet, sorry. This test is Android only.</dd>
+  <dt>Do I need to use real details?</dt>
+  <dd>No. Try the sample wedding, or make up a function. Real use is welcome too.</dd>
+  <dt>Will there be ads?</dt>
+  <dd>A few, to keep it free. Never on your first day, never while you fill in a form, and never in the sample wedding.</dd>
+  <dt>Something broke. What do I do?</dt>
+  <dd>Tell me in the <a href="https://docs.google.com/forms/d/e/1FAIpQLSd1GsVR6ABRE5L3XII6FkjR88WuRnL_GGUBpuIHvMlTu22qiA/viewform">feedback form</a> (a screenshot helps), or email <a href="mailto:ramkumarbalakrishnan1@gmail.com?subject=Vizha%20testing">ramkumarbalakrishnan1@gmail.com</a>.</dd>
+</dl>
+
+<footer>Made with care for Indian families · Ramkumar Balakrishnan</footer>
+</main>
+</body>
+</html>
