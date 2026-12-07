@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vizha: Family Function Planner</title>
+<meta name="description" content="Vizha is a simple, offline planner for Indian family functions: weddings, Seemantham, housewarmings, ear piercing, birthdays and more. Guests, budget, vendors, menu and checklist in one app.">
+<meta property="og:title" content="Vizha: Family Function Planner 🪔">
+<meta property="og:description" content="Plan the whole function in one app. Guests, budget, vendors & menu. Offline, no login, private.">
+<meta property="og:image" content="https://ramkumarbalan.github.io/images/og.jpg">
+<meta property="og:url" content="https://ramkumarbalan.github.io/">
+<link rel="icon" href="images/icon.png">
+<style>
+  :root { --bg:#FBF7F0; --card:#fff; --text:#2A2230; --muted:#6B6070; --purple:#5B2A86; --head:#5B2A86; --gold:#C9A24B; --soft:#E8D6AA; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1C1622; --card:#261E2E; --text:#EDE6F2; --muted:#A99BB3; --head:#C9A9E6; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system,"Segoe UI",Roboto,Inter,sans-serif; }
+  h1,h2,h3 { font-family:Georgia,"Playfair Display",serif; line-height:1.2; }
+  a { color:var(--head); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+
+  .hero { background:var(--purple) radial-gradient(circle at 80% 20%, #7F4EAC 0%, transparent 55%); color:#FBF7F0; padding:56px 0 64px; }
+  .hero .wrap { display:flex; gap:40px; align-items:center; flex-wrap:wrap; }
+  .hero .copy { flex:1 1 380px; }
+  .brand { display:flex; align-items:center; gap:14px; margin-bottom:28px; }
+  .brand img { width:64px; height:64px; border-radius:16px; }
+  .brand b { font-family:Georgia,serif; font-size:30px; }
+  .brand span { display:block; color:var(--soft); font-size:14px; }
+  .hero h1 { font-size:44px; margin:0 0 16px; }
+  .hero h1 em { color:var(--gold); font-style:normal; }
+  .hero p { color:#E6DAF0; font-size:18px; margin:0 0 28px; max-width:460px; }
+  .btn { display:inline-block; min-height:48px; padding:13px 24px; border-radius:14px; background:var(--gold); color:#2A2230; font-weight:700; text-decoration:none; }
+  .btn.ghost { background:transparent; color:#FBF7F0; border:1.5px solid rgba(255,255,255,.4); margin-left:8px; }
+  .tag { margin-top:14px; font-size:14px; color:var(--soft); }
+  .hero .phones { flex:1 1 360px; display:flex; justify-content:center; gap:16px; }
+  .hero .phones img { width:46%; max-width:220px; border-radius:22px; box-shadow:0 18px 40px rgba(20,5,35,.45); }
+  .hero .phones img:first-child { transform:rotate(-4deg) translateY(16px); }
+  .hero .phones img:last-child { transform:rotate(4deg); }
+
+  section { padding:56px 0 8px; }
+  h2 { color:var(--head); font-size:32px; margin:0 0 8px; text-align:center; }
+  .sub { text-align:center; color:var(--muted); margin:0 auto 32px; max-width:560px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+  .card { background:var(--card); border-radius:18px; padding:22px; box-shadow:0 2px 10px rgba(0,0,0,.06); }
+  .card .i { font-size:26px; }
+  .card h3 { margin:8px 0 6px; font-size:19px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+
+  .gallery { display:flex; gap:16px; overflow-x:auto; padding:8px 4px 20px; scroll-snap-type:x mandatory; }
+  .gallery img { flex:0 0 auto; width:220px; border-radius:20px; scroll-snap-align:center; box-shadow:0 6px 18px rgba(0,0,0,.12); }
+
+  .functions { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+  .functions span { background:var(--card); border-radius:999px; padding:8px 16px; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+
+  .cta { margin:56px 0; background:var(--purple); color:#FBF7F0; border-radius:24px; padding:40px 24px; text-align:center; }
+  .cta h2 { color:#FBF7F0; }
+  .cta p { color:#E6DAF0; margin:0 0 24px; }
+
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:8px 0 48px; }
+  footer a { margin:0 8px; }
+  @media (max-width:600px) { .hero h1 { font-size:34px; } .btn.ghost { margin:10px 0 0; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="copy">
+      <div class="brand"><img src="images/icon.png" alt="Vizha logo"><div><b>Vizha</b><span>விழா · Family Function Planner</span></div></div>
+      <h1>Plan the whole function <em>in one app.</em></h1>
+      <p>Weddings, Seemantham, housewarmings, kaadhu kuthu, birthdays. Guests, budget, vendors, menu and tasks, all on your phone. No notebooks, no lost lists.</p>
+      <a class="btn" href="https://ramkumarbalan.github.io/vizha-test/">Get early access</a><a class="btn ghost" href="#features">See features</a>
+      <div class="tag">📱 Android · Free · Works offline · No login</div>
+    </div>
+    <div class="phones">
+      <img src="images/shot-02.jpg" alt="Vizha home screen with countdown and budget">
+      <img src="images/shot-04.jpg" alt="Vizha guest list with families">
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="features">
+  <h2>Everything for the big day</h2>
+  <p class="sub">Made for how Indian families really plan: lots of relatives, many vendors, and money going out every week.</p>
+  <div class="grid">
+    <div class="card"><div class="i">👨‍👩‍👧</div><h3>Guests &amp; families</h3><p>Add a whole family in one go, paste a list from WhatsApp, or pick from contacts. See who's invited at a glance.</p></div>
+    <div class="card"><div class="i">₹</div><h3>Budget &amp; expenses</h3><p>Planned, spent and left for every part of the function, in Indian format: ₹6,20,000 or ₹6.2L.</p></div>
+    <div class="card"><div class="i">🏪</div><h3>Vendors &amp; payments</h3><p>The price you agreed, every advance you paid, and what's still due and when.</p></div>
+    <div class="card"><div class="i">🍛</div><h3>Menu</h3><p>Plan breakfast, lunch and the reception dinner, then share the menu with your caterer on WhatsApp.</p></div>
+    <div class="card"><div class="i">✅</div><h3>Checklist &amp; shopping</h3><p>Suggested tasks for your function, and a shopping list from silk sarees to thamboolam bags.</p></div>
+    <div class="card"><div class="i">💍</div><h3>Two sides, kept separate</h3><p>The bride's side and the groom's side each plan their own guests, money and tasks, privately.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>See it in action</h2>
+  <p class="sub">Swipe through the screens.</p>
+  <div class="gallery">
+    <img src="images/shot-01.jpg" alt="Plan your family function in one app" loading="lazy">
+    <img src="images/shot-02.jpg" alt="Countdown, budget and plan at a glance" loading="lazy">
+    <img src="images/shot-04.jpg" alt="Guests and whole families" loading="lazy">
+    <img src="images/shot-05.jpg" alt="Paste a list and add everyone" loading="lazy">
+    <img src="images/shot-06.jpg" alt="Know where every rupee goes" loading="lazy">
+    <img src="images/shot-07.jpg" alt="Track every vendor payment" loading="lazy">
+    <img src="images/shot-08.jpg" alt="Shopping list with costs" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <h2>For every function</h2>
+  <p class="sub">Each comes with its own suggested checklist and budget parts.</p>
+  <div class="functions">
+    <span>💍 Wedding</span><span>💫 Engagement</span><span>🤰 Seemantham</span><span>🏠 Housewarming</span><span>👂 Kaadhu kuthu</span><span>🎂 Birthday</span><span>💐 Anniversary</span><span>✨ Your own function</span>
+  </div>
+</section>
+
+<section>
+  <h2>Your plans stay on your phone</h2>
+  <p class="sub">No account, no login, no server for your plans. Vizha works fully offline, even in airplane mode. Back up to a file whenever you like. <a href="https://ramkumarbalan.github.io/vizha-privacy/">Read the privacy policy</a>.</p>
+</section>
+
+<div class="cta">
+  <h2>Be one of the first families to try it</h2>
+  <p>Vizha is in early testing on Google Play. Join in 2 minutes and tell me what you think.</p>
+  <a class="btn" href="https://ramkumarbalan.github.io/vizha-test/">Join the Android test</a>
+</div>
+
+</main>
+
+<footer>
+  <div><a href="https://ramkumarbalan.github.io/vizha-test/">Early access</a>·<a href="https://ramkumarbalan.github.io/vizha-privacy/">Privacy policy</a>·<a href="mailto:ramkumarbalakrishnan1@gmail.com?subject=Vizha">Contact</a></div>
+  <p>Made with care for Indian families · Ramkumar Balakrishnan</p>
+</footer>
+
+</body>
+</html>
